@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ketia - Agentes IA Premium para tu Negocio</title>
+    <link rel="stylesheet" href="style.css?v=1.4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ketia.png" alt="Ketia" class="logo-img">
+             
+            </div>
+            <div class="nav-menu">
+                <a href="#que-es" class="nav-link" data-es="Qué es" data-en="What is">Qué es</a>
+                <a href="#beneficios" class="nav-link" data-es="Beneficios" data-en="Benefits">Beneficios</a>
+                <a href="#canales" class="nav-link" data-es="Canales" data-en="Channels">Canales</a>
+                <a href="#contacto" class="nav-link" data-es="Contacto" data-en="Contact">Contacto</a>
+                <button class="nav-cta" data-es="Solicitar Demo" data-en="Request Demo">Solicitar Demo</button>
+                <div class="nav-controls">
+                    <button class="lang-toggle" id="langToggle">
+                        <i class="fas fa-globe"></i>
+                        <span>ES</span>
+                    </button>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Premium -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-particles"></div>
+            <div class="hero-grid"></div>
+            <div class="network-world" id="networkWorld"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span data-es="Lideres en IA" data-en="AI Leaders">Lideres en IA</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-es="Ketia transforma tu negocio con" data-en="Ketia transforms your business with">Ketia transforma tu negocio con</span>
+                    <span class="gradient-text" data-es="Agentes IA Premium" data-en="Premium AI Agents">Agentes IA Premium</span>
+                </h1>
+                <p class="hero-subtitle" data-es="La solución más avanzada del mercado para automatizar ventas, atención al cliente y escalar tu operación con inteligencia artificial de última generación." data-en="The most advanced solution on the market to automate sales, customer service and scale your operation with cutting-edge artificial intelligence.">
+                    La solución más avanzada del mercado para automatizar ventas, atención al cliente y escalar tu operación con inteligencia artificial de última generación.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        <span data-es="Comenzar Ahora" data-en="Start Now">Comenzar Ahora</span>
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-play-circle"></i>
+                        <span data-es="Ver Demo" data-en="Watch Demo">Ver Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label" data-es="Clientes Premium" data-en="Premium Clients">Clientes Premium</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label" data-es="Uptime" data-en="Uptime">Uptime</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label" data-es="Soporte Elite" data-en="Elite Support">Soporte Elite</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+    <div class="premium-showcase">
+        <div class="showcase-card">
+            <div class="card-header">
+                <div class="status-indicator active"></div>
+                <span data-es="Agente IA Activo" data-en="AI Agent Active">Agente IA Activo</span>
+            </div>
+
+           <div class="chat-interface">
+    <div class="chat-messages" id="chatMessages">
+        
+        <div class="message bot">
+            <span data-es="✨ ¡Hola! Soy tu asistente premium de Ketia. ¿En qué puedo ayudarte hoy?" data-en="✨ Hello! I'm your premium Ketia assistant. How can I help you today?">
+                ✨ ¡Hola! Soy tu asistente premium de Ketia. ¿En qué puedo ayudarte hoy?
+            </span>
+        </div>
+
+        <div class="message user">
+            <span>Quiero saber los precios</span>
+        </div>
+
+        <div class="message bot">
+            <span>Claro. Te ayudo con eso 🙌 Tenemos planes adaptados a cada negocio. ¿Quieres que te muestre opciones rápidas o una propuesta personalizada?</span>
+        </div>
+
+        <div class="message user">
+            <span>También quiero agendar una demo</span>
+        </div>
+
+        <div class="message bot">
+            <span>Perfecto 🚀 Podemos agendar una demo para mostrarte cómo Ketia responde clientes, agenda citas y ayuda a vender más.</span>
+        </div>
+
+    </div>
+
+    <div class="quick-actions">
+        <div class="action-btn" onclick="simulateUserMessage('Necesito información sobre precios')">
+            <i class="fas fa-tag"></i>
+            <span data-es="Precios" data-en="Pricing">Precios</span>
+        </div>
+
+        <div class="action-btn" onclick="simulateUserMessage('Quiero agendar una demo')">
+            <i class="fas fa-calendar"></i>
+            <span data-es="Agendar Demo" data-en="Schedule Demo">Agendar Demo</span>
+        </div>
+
+        <div class="action-btn" onclick="simulateUserMessage('¿Cómo funciona?')">
+            <i class="fas fa-cog"></i>
+            <span data-es="Cómo funciona" data-en="How it works">Cómo funciona</span>
+        </div>
+    </div>
+
+    <div class="metrics-bar">
+        <div class="metric">
+            <span class="metric-label" data-es="Conversación" data-en="Conversation">Conversación</span>
+            <span class="metric-value">98%</span>
+        </div>
+
+        <div class="metric">
+            <span class="metric-label" data-es="Satisfacción" data-en="Satisfaction">Satisfacción</span>
+            <span class="metric-value">4.9⭐</span>
+        </div>
+
+        <div class="metric">
+            <span class="metric-label" data-es="Respuesta" data-en="Response">Respuesta</span>
+            <span class="metric-value">0.5s</span>
+        </div>
+    </div>
+</div> 
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Lleva tu negocio al siguiente nivel con IA</h2>
+                <p class="cta-subtitle">Automatiza hoy lo que mañana te hará crecer. Miles de empresas ya están vendiendo más con Agentes IA.</p>
+                
+                <div class="cta-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-rocket"></i>
+                        <span>Implementación en 48 horas</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Sin compromiso inicial</span>
+                    </div>
+                </div>
+                
+                <div class="cta-actions">
+                    <a href="demo.html" class="btn-primary btn-large">
+                        <i class="fas fa-calendar"></i>
+                        Agendar Demo Gratuita
+                    </a>
+                    <a href="https://wa.me/593968377741?text=Hola,%20quiero%20hablar%20con%20un%20experto%20de%20Agentes%20IA" class="btn-secondary btn-large" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Hablar con Experto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is an AI Agent Section Premium -->
+    <section class="section what-is" id="que-es">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span data-es="¿Qué es un" data-en="What is an">¿Qué es un</span>
+                    <span class="gradient-text" data-es="Agente IA?" data-en="AI Agent?">Agente IA?</span>
+                </h2>
+                <p class="section-subtitle" data-es="La tecnología que está transformando negocios en todo el mundo" data-en="The technology transforming businesses worldwide">
+                    La tecnología que está transformando negocios en todo el mundo
+                </p>
+            </div>
+            
+            <div class="what-is-showcase">
+                <div class="ai-visual-enhanced">
+                    <div class="ai-brain-animation">
+                        <div class="brain-core">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="neural-network">
+                            <div class="neural-node node-1"></div>
+                            <div class="neural-node node-2"></div>
+                            <div class="neural-node node-3"></div>
+                            <div class="neural-node node-4"></div>
+                            <div class="neural-node node-5"></div>
+                            <div class="neural-node node-6"></div>
+                            <div class="neural-connection conn-1"></div>
+                            <div class="neural-connection conn-2"></div>
+                            <div class="neural-connection conn-3"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="features-interactive">
+                    <div class="feature-block conversational">
+                        <div class="feature-icon-large">
+                            <i class="fas fa-comments"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="feature-content">
+                            <h3 data-es="Inteligencia Artificial Conversacional" data-en="Conversational Artificial Intelligence">
+                                Inteligencia Artificial Conversacional
+                            </h3>
+                            <p data-es="Un agente IA es un asistente inteligente que conversa naturalmente con tus clientes, entiende sus necesidades y responde con precisión como lo haría tu mejor vendedor." data-en="An AI agent is an intelligent assistant that naturally converses with your customers, understands their needs, and responds with precision like your best salesperson would.">
+                                Un agente IA es un asistente inteligente que conversa naturalmente con tus clientes, entiende sus necesidades y responde con precisión como lo haría tu mejor vendedor.
+                            </p>
+                            <div class="feature-highlights">
+                                <div class="highlight-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-es="Conversaciones naturales" data-en="Natural conversations">Conversaciones naturales</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-es="Entendimiento contextual" data-en="Contextual understanding">Entendimiento contextual</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-es="Respuestas precisas" data-en="Accurate responses">Respuestas precisas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-block availability">
+                        <div class="feature-icon-large">
+                            <i class="fas fa-infinity"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="feature-content">
+                            <h3 data-es="Disponibilidad Infinita" data-en="Infinite Availability">
+                                Disponibilidad Infinita
+                            </h3>
+                            <p data-es="Trabaja sin descanso, sin vacaciones y sin fatiga. Atiende a miles de clientes simultáneamente manteniendo la calidad en cada conversación." data-en="Works without rest, without vacations, and without fatigue. Attends to thousands of customers simultaneously while maintaining quality in every conversation.">
+                                Trabaja sin descanso, sin vacaciones y sin fatiga. Atiende a miles de clientes simultáneamente manteniendo la calidad en cada conversación.
+                            </p>
+                            <div class="feature-stats">
+                                <div class="stat-box">
+                                    <span class="stat-number">24/7</span>
+                                    <span class="stat-label" data-es="Siempre activo" data-en="Always active">Siempre activo</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-number">∞</span>
+                                    <span class="stat-label" data-es="Clientes simultáneos" data-en="Simultaneous clients">Clientes simultáneos</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-number">100%</span>
+                                    <span class="stat-label" data-es="Calidad constante" data-en="Constant quality">Calidad constante</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-block learning">
+                        <div class="feature-icon-large">
+                            <i class="fas fa-brain"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="feature-content">
+                            <h3 data-es="Aprendizaje Continuo" data-en="Continuous Learning">
+                                Aprendizaje Continuo
+                            </h3>
+                            <p data-es="Cada conversación lo hace más inteligente. Aprende de tus clientes, mejora sus respuestas y se adapta a tu negocio automáticamente." data-en="Every conversation makes it more intelligent. It learns from your customers, improves its responses, and automatically adapts to your business.">
+                                Cada conversación lo hace más inteligente. Aprende de tus clientes, mejora sus respuestas y se adapta a tu negocio automáticamente.
+                            </p>
+                            <div class="learning-progress">
+                                <div class="progress-item">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                    <span data-es="Análisis de conversaciones" data-en="Conversation analysis">Análisis de conversaciones</span>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 92%"></div>
+                                    </div>
+                                    <span data-es="Mejora de respuestas" data-en="Response improvement">Mejora de respuestas</span>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 78%"></div>
+                                    </div>
+                                    <span data-es="Adaptación al negocio" data-en="Business adaptation">Adaptación al negocio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Qué puede hacer un <span class="gradient-text">Agente IA</span> por tu negocio?</h2>
+                <p class="section-subtitle">Transforma tu operación y potencia tus resultados</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Atender Clientes 24/7</h3>
+                    <p>Nunca pierdas una oportunidad de venta. Responde instantáneamente a cualquier hora, en cualquier idioma.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">100%</span>
+                        <span class="metric-label">Disponibilidad</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Vender Automáticamente</h3>
+                    <p>Califica leads, presenta productos, cierra ventas y procesa pagos sin intervención humana.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">3x</span>
+                        <span class="metric-label">Más Conversiones</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3>Calificar Leads Inteligentemente</h3>
+                    <p>Identifica automáticamente los clientes más valiosos y prioriza tus esfuerzos de venta.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">85%</span>
+                        <span class="metric-label">Precisión</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Automatizar Procesos</h3>
+                    <p>Agenda reuniones, envía recordatorios, procesa pedidos y gestiona inventario automáticamente.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">70%</span>
+                        <span class="metric-label">Menos Trabajo Manual</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Reducir Costos Operativos</h3>
+                    <p>Reemplaza tareas repetitivas y reduce la necesidad de contratar más personal para crecer.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">60%</span>
+                        <span class="metric-label">Ahorro en Costos</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Escalar Globalmente</h3>
+                    <p>Expande tu negocio a cualquier país sin barreras de idioma o zona horaria.</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">∞</span>
+                        <span class="metric-label">Escalabilidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Channels Section Premium -->
+    <section class="section channels" id="canales">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span data-es="Funciona en" data-en="Works on">Funciona en</span>
+                    <span class="gradient-text" data-es="Todos los Canales" data-en="All Channels">Todos los Canales</span>
+                </h2>
+                <p class="section-subtitle" data-es="Un solo agente, múltiples plataformas, experiencia unificada" data-en="One agent, multiple platforms, unified experience">
+                    Un solo agente, múltiples plataformas, experiencia unificada
+                </p>
+            </div>
+            <div class="channels-showcase">
+    <div class="channels-grid">
+
+        <div class="platform-feature-card platform-intro-card">
+            <div class="feature-header">
+                <div class="feature-icon-large">
+                    <i class="fas fa-circle-nodes"></i>
+                </div>
+                <h3 data-es="Plataforma Visual" data-en="Visual Platform">Plataforma Visual</h3>
+                <span class="feature-badge" data-es="Core" data-en="Core">Core</span>
+            </div>
+            <div class="feature-content">
+                <p data-es="Plataforma visual para construir agentes IA y flujos conversacionales usando nodos y conexiones." data-en="Visual platform to build AI agents and conversational flows using nodes and connections.">
+                    Plataforma visual para construir agentes IA y flujos conversacionales usando nodos y conexiones.
+                </p>
+                <div class="feature-list">
+                    <div class="list-item">
+                        <i class="fas fa-check"></i>
+                        <span data-es="Skills: Flujos con lógica y condiciones" data-en="Skills: Flows with logic and conditions">Skills: Flujos con lógica y condiciones</span>
+                    </div>
+                    <div class="list-item">
+                        <i class="fas fa-check"></i>
+                        <span data-es="Tools: Funciones reutilizables y APIs" data-en="Tools: Reusable functions and APIs">Tools: Funciones reutilizables y APIs</span>
+                    </div>
+                    <div class="list-item">
+                        <i class="fas fa-check"></i>
+                        <span data-es="Nodos: Texto, imágenes, botones, AI, más" data-en="Nodes: Text, images, buttons, AI, more">Nodos: Texto, imágenes, botones, AI, más</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="platform-feature-card">
+         
+                        <div class="feature-header">
+                            <div class="feature-icon-large">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h3 data-es="Connect" data-en="Connect">Connect</h3>
+                            <span class="feature-badge" data-es="Multicanal" data-en="Multichannel">Multicanal</span>
+                        </div>
+                        <div class="feature-content">
+                            <p data-es="Bandeja unificada para equipos de atención al cliente con transferencia humana cuando lo necesites." data-en="Unified inbox for customer service teams with human transfer when needed.">
+                                Bandeja unificada para equipos de atención al cliente con transferencia humana cuando lo necesites.
+                            </p>
+                            <div class="feature-list">
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="WhatsApp, Instagram, Facebook, Email" data-en="WhatsApp, Instagram, Facebook, Email">WhatsApp, Instagram, Facebook, Email</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="CRM integrado y gestión de equipos" data-en="Integrated CRM and team management">CRM integrado y gestión de equipos</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Transferencia entre agentes y app móvil" data-en="Agent transfer and mobile app">Transferencia entre agentes y app móvil</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="platform-feature-card">
+                        <div class="feature-header">
+                            <div class="feature-icon-large">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h3 data-es="Campañas" data-en="Campaigns">Campañas</h3>
+                            <span class="feature-badge" data-es="Masivo" data-en="Massive">Masivo</span>
+                        </div>
+                        <div class="feature-content">
+                            <p data-es="Envío masivo de mensajes proactivos por WhatsApp con plantillas aprobadas por Meta." data-en="Massive sending of proactive WhatsApp messages with Meta-approved templates.">
+                                Envío masivo de mensajes proactivos por WhatsApp con plantillas aprobadas por Meta.
+                            </p>
+                            <div class="feature-list">
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Personalización con variables dinámicas" data-en="Personalization with dynamic variables">Personalización con variables dinámicas</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Botones interactivos y archivos adjuntos" data-en="Interactive buttons and attachments">Botones interactivos y archivos adjuntos</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Métricas completas: enviados, leídos, respondidos" data-en="Complete metrics: sent, read, responded">Métricas completas: enviados, leídos, respondidos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="platform-feature-card">
+                        <div class="feature-header">
+                            <div class="feature-icon-large">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3 data-es="Databases" data-en="Databases">Databases</h3>
+                            <span class="feature-badge" data-es="Gestionado" data-en="Managed">Gestionado</span>
+                        </div>
+                        <div class="feature-content">
+                            <p data-es="Base de datos gestionada para crear colecciones sin necesidad de infraestructura." data-en="Managed database to create collections without infrastructure.">
+                                Base de datos gestionada para crear colecciones sin necesidad de infraestructura.
+                            </p>
+                            <div class="feature-list">
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Importaciones masivas CSV/XLSX" data-en="Massive CSV/XLSX imports">Importaciones masivas CSV/XLSX</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Monitor de uso y API Keys" data-en="Usage monitor and API Keys">Monitor de uso y API Keys</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Triggers y soporte MCP" data-en="Triggers and MCP support">Triggers y soporte MCP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="platform-feature-card">
+                        <div class="feature-header">
+                            <div class="feature-icon-large">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 data-es="Functions" data-en="Functions">Functions</h3>
+                            <span class="feature-badge" data-es="Serverless" data-en="Serverless">Serverless</span>
+                        </div>
+                        <div class="feature-content">
+                            <p data-es="Plataforma serverless en TypeScript para crear endpoints y herramientas personalizadas." data-en="Serverless platform in TypeScript to create endpoints and custom tools.">
+                                Plataforma serverless en TypeScript para crear endpoints y herramientas personalizadas.
+                            </p>
+                            <div class="feature-list">
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Endpoints HTTP y webhooks" data-en="HTTP endpoints and webhooks">Endpoints HTTP y webhooks</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Cron jobs y automatizaciones" data-en="Cron jobs and automations">Cron jobs y automatizaciones</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Despliegue instantáneo con un comando" data-en="Instant deployment with one command">Despliegue instantáneo con un comando</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="platform-feature-card">
+                        <div class="feature-header">
+                            <div class="feature-icon-large">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h3 data-es="Integraciones" data-en="Integrations">Integraciones</h3>
+                            <span class="feature-badge" data-es="Marketplace" data-en="Marketplace">Marketplace</span>
+                        </div>
+                        <div class="feature-content">
+                            <p data-es="Conecta con las mejores herramientas del mercado para potenciar tu negocio." data-en="Connect with the best market tools to power your business.">
+                                Conecta con las mejores herramientas del mercado para potenciar tu negocio.
+                            </p>
+                            <div class="feature-list">
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="E-commerce: Shopify, VTEX, WooCommerce" data-en="E-commerce: Shopify, VTEX, WooCommerce">E-commerce: Shopify, VTEX, WooCommerce</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Pagos: Mercado Pago, Stripe, más" data-en="Payments: Mercado Pago, Stripe, more">Pagos: Mercado Pago, Stripe, más</span>
+                                </div>
+                                <div class="list-item">
+                                    <i class="fas fa-check"></i>
+                                    <span data-es="Herramientas: HubSpot, Slack, Google Suite" data-en="Tools: HubSpot, Slack, Google Suite">Herramientas: HubSpot, Slack, Google Suite</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="integration-features">
+                <div class="feature-item">
+                    <i class="fas fa-sync"></i>
+                    <h4 data-es="Sincronización Total" data-en="Total Synchronization">Sincronización Total</h4>
+                    <p data-es="Conversaciones continuas sin importar el canal" data-en="Continuous conversations regardless of channel">
+                        Conversaciones continuas sin importar el canal
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4 data-es="Seguridad Empresarial" data-en="Enterprise Security">Seguridad Empresarial</h4>
+                    <p data-es="Protección de datos en todas las plataformas" data-en="Data protection on all platforms">
+                        Protección de datos en todas las plataformas
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-language"></i>
+                    <h4 data-es="Multiidioma Inteligente" data-en="Intelligent Multilanguage">Multiidioma Inteligente</h4>
+                    <p data-es="Detección automática del idioma del cliente" data-en="Automatic detection of customer language">
+                        Detección automática del idioma del cliente
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-cogs"></i>
+                    <h4 data-es="Configuración Centralizada" data-en="Centralized Configuration">Configuración Centralizada</h4>
+                    <p data-es="Un solo panel para gestionar todos los canales" data-en="One dashboard to manage all channels">
+                        Un solo panel para gestionar todos los canales
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="section use-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Casos de <span class="gradient-text">Uso Reales</span></h2>
+                <p class="section-subtitle">Descubre cómo empresas como la tuya están revolucionando su operación</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Asistente de compras personalizado que recomienda productos, procesa pedidos y resuelve dudas al instante.</p>
+                    <ul class="use-case-points">
+                        <li>Recomendaciones inteligentes</li>
+                        <li>Seguimiento de pedidos</li>
+                        <li>Atención postventa</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Inmobiliarias</h3>
+                    <p>Agenda visitas, califica interesados y proporciona información detallada de propiedades automáticamente.</p>
+                    <ul class="use-case-points">
+                        <li>Calificación de prospectos</li>
+                        <li>Agendamiento de visitas</li>
+                        <li>Información de propiedades</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Educación</h3>
+                    <p>Guía a estudiantes, resuelve dudas académicas y gestiona inscripciones 24/7 sin interrupciones.</p>
+                    <ul class="use-case-points">
+                        <li>Orientación académica</li>
+                        <li>Gestión de cursos</li>
+                        <li>Soporte estudiantil</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Salud</h3>
+                    <p>Agenda citas, recuerda medicamentos y proporciona información médica básica de forma segura.</p>
+                    <ul class="use-case-points">
+                        <li>Agendamiento de citas</li>
+                        <li>Recordatorios médicos</li>
+                        <li>Triaje inicial</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Automotriz</h3>
+                    <p>Vende vehículos, agenda test drives y gestiona servicios postventa con conversaciones naturales.</p>
+                    <ul class="use-case-points">
+                        <li>Venta de vehículos</li>
+                        <li>Agendamiento de test drives</li>
+                        <li>Servicio postventa</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restaurantes</h3>
+                    <p>Toma reservas, gestiona pedidos y promociona menús especiales a través de WhatsApp.</p>
+                    <ul class="use-case-points">
+                        <li>Gestión de reservas</li>
+                        <li>Toma de pedidos</li>
+                        <li>Promociones automáticas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why AI Section -->
+    <section class="section why-ai">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Por qué <span class="gradient-text">Agentes IA</span> vs Humano?</h2>
+                <p class="section-subtitle">La comparación que cambiará tu perspectiva</p>
+            </div>
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <div class="comparison-feature">Característica</div>
+                    <div class="comparison-human">Humano</div>
+                    <div class="comparison-ai">Agente IA</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Disponibilidad</span>
+                    </div>
+                    <div class="comparison-human">8 horas/día</div>
+                    <div class="comparison-ai">24/7 infinito</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-users"></i>
+                        <span>Capacidad Concurrente</span>
+                    </div>
+                    <div class="comparison-human">1-3 clientes</div>
+                    <div class="comparison-ai">Ilimitada</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Costo Mensual</span>
+                    </div>
+                    <div class="comparison-human">$1,000-3,000</div>
+                    <div class="comparison-ai">$100-300</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Escalabilidad</span>
+                    </div>
+                    <div class="comparison-human">Limitada</div>
+                    <div class="comparison-ai">Instantánea</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-brain"></i>
+                        <span>Memoria Perfecta</span>
+                    </div>
+                    <div class="comparison-human">Parcial</div>
+                    <div class="comparison-ai">Total</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">
+                        <i class="fas fa-language"></i>
+                        <span>Idiomas</span>
+                    </div>
+                    <div class="comparison-human">1-3 idiomas</div>
+                    <div class="comparison-ai">100+ idiomas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-cta">
+                    <h4>¿Listo para transformar tu negocio?</h4>
+                    <div class="cta-buttons">
+                        <a href="demo.html" class="btn-primary">
+                            <i class="fas fa-calendar"></i>
+                            Agendar Demo Gratuita
+                        </a>
+                        <a href="https://wa.me/593968377741?text=Hola,%20quiero%20hablar%20con%20un%20experto%20de%20Agentes%20IA" class="btn-secondary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Hablar con Experto
+                        </a>
+                    </div>
+                </div>
+                <p class="footer-description">
+                    El futuro de la automatización empresarial está aquí. 
+                    Transforma tu negocio con inteligencia artificial conversacional.
+                </p>
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Agentes IA</span>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Soluciones</h4>
+                    <ul class="footer-links">
+                        <li><a href="#ventas">Ventas Automáticas</a></li>
+                        <li><a href="#atencion">Atención al Cliente</a></li>
+                        <li><a href="#leads">Calificación de Leads</a></li>
+                        <li><a href="#procesos">Automatización de Procesos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#casos">Casos de Éxito</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#carreras">Carreras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>holahdvdb@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+593 968 377 741</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Global - Atención 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agentes IA. Todos los derechos reservados. | Privacidad | Términos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.2"></script>
+</body>
+</html>

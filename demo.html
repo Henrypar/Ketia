@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Demo Gratuita - Agentes IA</title>
+    <link rel="stylesheet" href="style.css?v=1.4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ketia.png" alt="Ketia" class="logo-img">
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="index.html#que-es" class="nav-link">Qué es</a>
+                <a href="index.html#beneficios" class="nav-link">Beneficios</a>
+                <a href="index.html#canales" class="nav-link">Canales</a>
+                <a href="index.html#contacto" class="nav-link">Contacto</a>
+                <button class="nav-cta">Agendar Demo</button>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Demo Section -->
+    <section class="section demo-section" style="padding: 120px 0 80px;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Agenda tu <span class="gradient-text">Demo Gratuita</span></h2>
+                <p class="section-subtitle">Descubre cómo nuestros Agentes IA pueden transformar tu negocio en 30 minutos</p>
+            </div>
+
+            <div class="demo-container">
+                <div class="demo-form-card">
+                    <form id="demoForm" class="demo-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nombre">Nombre Completo *</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="empresa">Empresa *</label>
+                                <input type="text" id="empresa" name="empresa" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Corporativo *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono *</label>
+                                <input type="tel" id="telefono" name="telefono" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cargo">Cargo</label>
+                            <input type="text" id="cargo" name="cargo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tamaño-empresa">Tamaño de la Empresa *</label>
+                            <select id="tamaño-empresa" name="tamaño_empresa" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="1-10">1-10 empleados</option>
+                                <option value="11-50">11-50 empleados</option>
+                                <option value="51-200">51-200 empleados</option>
+                                <option value="201-500">201-500 empleados</option>
+                                <option value="500+">Más de 500 empleados</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interes">Área de Interés *</label>
+                            <select id="interes" name="interes" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="ventas">Automatización de Ventas</option>
+                                <option value="soporte">Atención al Cliente</option>
+                                <option value="leads">Calificación de Leads</option>
+                                <option value="procesos">Automatización de Procesos</option>
+                                <option value="todos">Todas las áreas</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje (Opcional)</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tus necesidades específicas..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="terminos" name="terminos" required>
+                                Acepto los términos y condiciones y la política de privacidad *
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">
+                            <i class="fas fa-calendar-check"></i>
+                            Agendar Demo Gratuita
+                        </button>
+                    </form>
+
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>¡Solicitud Recibida!</h3>
+                        <p>Nos pondremos en contacto contigo en las próximas 24 horas para agendar tu demo.</p>
+                        <a href="index.html" class="btn-secondary">Volver al Inicio</a>
+                    </div>
+                </div>
+
+                <div class="demo-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>30 Minutos</h4>
+                        <p>Una demo completa y personalizada para tu negocio.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h4>Online</h4>
+                        <p>Realizamos la demo por Google Meet o Zoom.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h4>Sin Compromiso</h4>
+                        <p>Es completamente gratuita y sin ningún compromiso.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>ROI Visible</h4>
+                        <p>Te mostraremos cómo obtener retorno en 90 días.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-cta">
+                    <h4>¿Listo para transformar tu negocio?</h4>
+                    <div class="cta-buttons">
+                        <a href="demo.html" class="btn-primary">
+                            <i class="fas fa-calendar"></i>
+                            Agendar Demo Gratuita
+                        </a>
+                        <a href="https://wa.me/593968377741?text=Hola,%20quiero%20hablar%20con%20un%20experto%20de%20Agentes%20IA" class="btn-secondary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Hablar con Experto
+                        </a>
+                    </div>
+                </div>
+                <p class="footer-description">
+                    El futuro de la automatización empresarial está aquí. 
+                    Transforma tu negocio con inteligencia artificial conversacional.
+                </p>
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Agentes IA</span>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>holahdvdb@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+593 968 377 741</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Global - Atención 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agentes IA. Todos los derechos reservados. | Privacidad | Términos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.2"></script>
+    <script>
+        document.getElementById('demoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener datos del formulario
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Mostrar loading
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+            submitBtn.disabled = true;
+            
+            // Preparar email
+            const subject = encodeURIComponent('Nueva Solicitud de Demo - Agentes IA');
+            const body = encodeURIComponent(`
+HOLA,
+
+Has recibido una nueva solicitud de demostración para Agentes IA:
+
+DATOS DE CONTACTO:
+• Nombre: ${data.nombre}
+• Empresa: ${data.empresa}
+• Email: ${data.email}
+• Teléfono: ${data.telefono}
+• Cargo: ${data.cargo}
+
+INFORMACIÓN EMPRESARIAL:
+• Tamaño de Empresa: ${data.tamaño_empresa}
+• Área de Interés: ${data.interes}
+
+MENSAJE ADICIONAL:
+${data.mensaje || 'No especificó mensaje adicional'}
+
+---
+Esta solicitud fue generada automáticamente desde el formulario de demo de Agentes IA.
+Por favor contactar al cliente en las próximas 24 horas para agendar la demostración.
+
+Contacto directo: ${data.telefono}
+Email: ${data.email}
+            `);
+            
+            // Abrir email client
+            window.location.href = `mailto:holahdvdb@gmail.com?subject=${subject}&body=${body}`;
+            
+            // Mostrar mensaje de éxito después de un delay
+            setTimeout(() => {
+                document.getElementById('demoForm').style.display = 'none';
+                document.getElementById('successMessage').style.display = 'block';
+                
+                // También enviar WhatsApp como respaldo
+                const whatsappMsg = encodeURIComponent(
+                    `Hola, soy ${data.nombre} de ${data.empresa}. Solicité una demo de Agentes IA desde tu web. Mi email es ${data.email} y teléfono ${data.telefono}. Área de interés: ${data.interes}.`
+                );
+                
+                // Opcional: abrir WhatsApp en nueva pestaña
+                setTimeout(() => {
+                    console.log('WhatsApp link:', `https://wa.me/593968377741?text=${whatsappMsg}`);
+                }, 2000);
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
